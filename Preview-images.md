@@ -25,4 +25,6 @@ Note: even if you are using EXIF or manual rotation, you should provide the nati
 
 ### Restrictions
 
-The tiling flag of the `ImageSource` you provide for a preview is ignored. Preview images cannot be subsampled or tiled, so you must ensure they are smaller than the `Canvas` maximum bitmap size. As a rule, never use a preview over 2048px wide or tall. Generally, 1000px will be more than enough for any device, and you can use drawable resources to provide smaller images for small and low resolution devices.
+The tiling flag of the `ImageSource` you provide for a preview is ignored. Preview images cannot be subsampled or tiled, so you must ensure they are smaller than the `Canvas` maximum bitmap size. As a rule, never use a preview over 2048px wide or tall.
+
+Generally, 1000px will be more than enough for any device, and you can use drawable resources to provide smaller images for small and low resolution devices. Bear in mind that large preview images will take longer to load and may cause `OutOfMemoryError`s.
