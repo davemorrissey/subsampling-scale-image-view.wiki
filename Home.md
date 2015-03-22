@@ -43,7 +43,8 @@ The aim of this library is to solve some of the common problems when displaying 
 * Public methods for animating the scale and center
 * Customisable duration and easing
 * Optional uninterruptible animations
-[Read more](https://github.com/davemorrissey/subsampling-scale-image-view/wiki/Animation)
+
+[Animation guide](https://github.com/davemorrissey/subsampling-scale-image-view/wiki/Animation)
 
 #### Overridable event detection
 * Supports `OnClickListener` and `OnLongClickListener`
