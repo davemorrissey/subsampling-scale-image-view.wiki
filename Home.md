@@ -1,7 +1,5 @@
 ## About
 
-**This wiki is a work in progress, more pages will be added in the coming days**
-
 This is a custom image view for Android, designed for photo galleries and displaying huge images. It includes all the standard gestures for zooming and panning images, and provides some extra useful features for animating the image position and scale and rotating the image.
 
 The view is highly configurable, and designed for extension from the ground up. You can easily add your own overlays anchored to points on your image, and customise event detection. See the sample app and its source code for some examples.
@@ -45,8 +43,6 @@ The aim of this library is to solve some of the common problems when displaying 
 * Public methods for animating the scale and center
 * Customisable duration and easing
 * Optional uninterruptible animations
-
-[Animation guide](https://github.com/davemorrissey/subsampling-scale-image-view/wiki/Animation)
 
 #### Overridable event detection
 * Supports `OnClickListener` and `OnLongClickListener`
